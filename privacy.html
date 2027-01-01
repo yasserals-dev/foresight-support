@@ -6,79 +6,39 @@
     <title>Privacy Policy - Foresight</title>
     <link rel="icon" type="image/png" href="./icon.png?v=4">
     <link rel="apple-touch-icon" href="./icon.png?v=4">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Note: SRI (Subresource Integrity) is not used for Google Fonts as the CSS content varies by browser -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet" crossorigin="anonymous">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #F7F5F1;
-            min-height: 100vh;
-            padding: 20px;
-        }
-        [dir="rtl"] body {
-            font-family: 'Almarai', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            text-align: right;
-            direction: rtl;
-        }
-        .container {
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            max-width: 800px;
-            margin: 0 auto;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
-            border: 1px solid #E5E0D8;
-        }
-        .header { text-align: center; margin-bottom: 30px; }
-        .header-top {
-            display: flex;
-            justify-content: flex-end;
-            margin-bottom: 15px;
-        }
-        .lang-toggle {
-            background: #F0EDE7;
-            border: 1px solid #E5E0D8;
-            padding: 6px 14px;
-            border-radius: 8px;
-            font-size: 14px;
-            font-weight: 600;
-            cursor: pointer;
-            color: #1D1D1F;
-            transition: all 0.2s;
-            font-family: inherit;
-        }
-        .lang-toggle:hover {
-            border-color: #3872C4;
-            color: #3872C4;
-        }
-        .logo { 
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 15px;
-        }
-        .logo img {
-            width: 64px;
-            height: 64px;
-            border-radius: 14px;
-        }
-        h1 { color: #1D1D1F; margin-bottom: 5px; font-size: 28px; }
-        .updated { color: #A8A29E; font-size: 14px; margin-bottom: 30px; }
-        h2 { color: #1D1D1F; font-size: 20px; margin: 25px 0 15px 0; }
-        h3 { color: #1D1D1F; font-size: 16px; margin: 20px 0 10px 0; }
-        p { color: #6B6560; line-height: 1.8; margin-bottom: 15px; }
-        ul { color: #6B6560; line-height: 1.8; margin-bottom: 15px; }
-        [dir="ltr"] ul { margin-left: 25px; }
-        [dir="rtl"] ul { margin-right: 25px; }
-        li { margin-bottom: 8px; }
-        .highlight { background: #F0EDE7; padding: 20px; border-radius: 10px; margin: 20px 0; }
-        .back-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; color: #3872C4; text-decoration: none; font-weight: 500; }
-        .back-link:hover { text-decoration: underline; }
-        .footer { margin-top: 40px; text-align: center; color: #A8A29E; font-size: 14px; padding-top: 20px; border-top: 1px solid #E5E0D8; }
-        a { color: #3872C4; }
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(./fonts/Manrope-Regular.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(./fonts/Manrope-SemiBold.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(./fonts/Manrope-Bold.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:400;font-display:swap;src:url(./fonts/Almarai-Regular.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:600 700;font-display:swap;src:url(./fonts/Almarai-Bold.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#FAFBFC;--surface:#EAECEF;--card:#FFFFFF;--border:#E4E7EC;--divider:#EDEEF1;--text:#141A24;--text2:#5A6472;--muted:#646E7D;--accent:#2564EB;--wash:#E7EEFB;--fill:#5AA0F2;--label:#0A0E17;--good:#0E7A50;--bad:#C63C39;--calm:#0E7A50;--stable:#2564EB;--stretched:#8F5E0A;--risky:#C63C39;--cash:#3E7CB1;--fund:#0891B2;--goals:#3E8E43;--inv:#7E57C2;--loan:#A8548A;--shadow:0 4px 12px rgba(20,26,36,.06);--nav:rgba(250,251,252,.92);--foot:#0F1420;--footline:#242C3C;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1420;--surface:#1E2432;--card:#171C28;--border:#242C3C;--divider:#2A3346;--text:#F4F6FA;--text2:#99A2B4;--muted:#7E8799;--accent:#7FB8FF;--wash:#1B2740;--fill:#5FA5FA;--label:#0A0E17;--good:#34D399;--bad:#F87171;--calm:#34D399;--stable:#5FA5FA;--stretched:#FBBF24;--risky:#F87171;--cash:#6BA6DE;--fund:#2CC5DE;--goals:#5CCB63;--inv:#A98EDA;--loan:#D07FB4;--shadow:0 4px 12px rgba(0,0,0,.18);--nav:rgba(15,20,32,.92);--foot:#171C28;--footline:#2A3346;color-scheme:dark}}
+body{--k:1;font-family:Manrope,-apple-system,sans-serif;background:var(--bg);min-height:100vh;padding:20px}
+[dir=rtl] body{--k:1.1;font-family:Almarai,Manrope,sans-serif;text-align:right;direction:rtl}
+body .container{background:var(--card);border-radius:20px;padding:clamp(20px,5vw,40px);max-width:800px;margin:0 auto;box-shadow:var(--shadow);border:1px solid var(--border)}
+body .header{text-align:center;margin-bottom:30px}
+body .header-top{display:flex;justify-content:flex-end;margin-bottom:15px}
+body .lang-toggle{background:var(--card);border:1px solid var(--border);padding:10px 14px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);font-family:Almarai,Manrope,sans-serif}
+body .lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
+body .logo{display:inline-flex;align-items:center;justify-content:center;margin-bottom:15px}
+body .logo img{width:64px;height:64px;border-radius:14px;box-shadow:0 0 0 1px var(--border)}
+body h1{color:var(--text);margin-bottom:5px;font-size:calc(28px*var(--k));font-weight:700;line-height:1.25}
+body .updated{color:var(--muted);font-size:calc(14px*var(--k));margin-bottom:30px}
+body h2{color:var(--text);font-size:calc(20px*var(--k));font-weight:700;margin:28px 0 14px;line-height:1.35}
+body h3{color:var(--text);font-size:calc(16px*var(--k));font-weight:600;margin:20px 0 10px}
+body p{color:var(--text2);font-size:calc(15px*var(--k));line-height:1.75;margin-bottom:15px}
+body ul{color:var(--text2);font-size:calc(15px*var(--k));line-height:1.75;margin-bottom:15px;margin-inline-start:22px}
+body li{margin-bottom:8px}
+body strong{color:var(--text);font-weight:600}
+body .highlight{background:var(--wash);padding:20px;border-radius:14px;margin:20px 0}
+body .warning{background:var(--surface);padding:20px;border-radius:14px;margin:20px 0;border-inline-start:4px solid var(--stretched)}
+body .back-link{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--accent);text-decoration:none;font-weight:600;font-size:calc(15px*var(--k));min-height:44px}
+body .back-link:hover{text-decoration:underline}
+body .footer{margin-top:40px;text-align:center;padding-top:20px;border-top:1px solid var(--border)}
+body .footer p{color:var(--muted);font-size:calc(14px*var(--k))}
+body a{color:var(--accent);overflow-wrap:anywhere}
     </style>
 </head>
 <body>
