@@ -4,8 +4,6 @@
 @font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(./fonts/Manrope-Bold.woff2) format('woff2')}
 @font-face{font-family:Almarai;font-weight:400;font-display:swap;src:url(./fonts/Almarai-Regular.woff2) format('woff2')}
 @font-face{font-family:Almarai;font-weight:600 700;font-display:swap;src:url(./fonts/Almarai-Bold.woff2) format('woff2')}
-/* Both languages are in each page; the one that matches <html lang> shows. */
-html[lang=ar] .site[lang=en],html:not([lang=ar]) .site[lang=ar]{display:none}
 :root{--bg:#FAFBFC;--surface:#EAECEF;--card:#FFFFFF;--border:#E4E7EC;--divider:#EDEEF1;--text:#141A24;--text2:#5A6472;--muted:#646E7D;--accent:#2564EB;--wash:#E7EEFB;--fill:#5AA0F2;--label:#0A0E17;--good:#0E7A50;--bad:#C63C39;--calm:#0E7A50;--stable:#2564EB;--stretched:#8F5E0A;--risky:#C63C39;--cash:#3E7CB1;--fund:#0891B2;--goals:#3E8E43;--inv:#7E57C2;--loan:#A8548A;--shadow:0 4px 12px rgba(20,26,36,.06);--nav:rgba(250,251,252,.92);--foot:#0F1420;--footline:#242C3C;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--bg:#0F1420;--surface:#1E2432;--card:#171C28;--border:#242C3C;--divider:#2A3346;--text:#F4F6FA;--text2:#99A2B4;--muted:#7E8799;--accent:#7FB8FF;--wash:#1B2740;--fill:#5FA5FA;--label:#0A0E17;--good:#34D399;--bad:#F87171;--calm:#34D399;--stable:#5FA5FA;--stretched:#FBBF24;--risky:#F87171;--cash:#6BA6DE;--fund:#2CC5DE;--goals:#5CCB63;--inv:#A98EDA;--loan:#D07FB4;--shadow:0 4px 12px rgba(0,0,0,.18);--nav:rgba(15,20,32,.92);--foot:#171C28;--footline:#2A3346;color-scheme:dark}}
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}

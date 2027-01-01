@@ -4,6 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terms of Service - Foresight</title>
+    <link rel="canonical" href="https://foresightfinancialplanner.com/terms">
+    <link rel="alternate" hreflang="en" href="https://foresightfinancialplanner.com/terms">
+    <link rel="alternate" hreflang="ar" href="https://foresightfinancialplanner.com/ar/terms">
+    <link rel="alternate" hreflang="x-default" href="https://foresightfinancialplanner.com/terms">
+    <script>
+    // The app and older links open pages with ?lang=. Send the other language to its own address, and drop the rest.
+    (function () {
+        var q = new URLSearchParams(location.search), l = q.get('lang');
+        if (l === null) return;
+        q.delete('lang'); q = q.toString();
+        var rest = (q ? '?' + q : '') + location.hash;
+        if (l === 'ar') location.replace('./ar/terms' + rest); else history.replaceState(null, '', location.pathname + rest);
+    })();
+    </script>
     <link rel="icon" type="image/png" href="./icon.png?v=4">
     <link rel="apple-touch-icon" href="./icon.png?v=4">
     <style>
@@ -20,7 +34,7 @@ body{--k:1;font-family:Manrope,-apple-system,sans-serif;background:var(--bg);min
 body .container{background:var(--card);border-radius:20px;padding:clamp(20px,5vw,40px);max-width:800px;margin:0 auto;box-shadow:var(--shadow);border:1px solid var(--border)}
 body .header{text-align:center;margin-bottom:30px}
 body .header-top{display:flex;justify-content:flex-end;margin-bottom:15px}
-body .lang-toggle{background:var(--card);border:1px solid var(--border);padding:10px 14px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);font-family:Almarai,Manrope,sans-serif}
+body .lang-toggle{display:inline-block;text-decoration:none;line-height:normal;background:var(--card);border:1px solid var(--border);padding:10px 14px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);font-family:Almarai,Manrope,sans-serif}
 body .lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
 body .logo{display:inline-flex;align-items:center;justify-content:center;margin-bottom:15px}
 body .logo img{width:64px;height:64px;border-radius:14px;box-shadow:0 0 0 1px var(--border)}
@@ -44,7 +58,7 @@ body a{color:var(--accent);overflow-wrap:anywhere}
 <body>
     <div class="container">
         <div class="header-top">
-            <button class="lang-toggle" onclick="toggleLanguage()" id="langToggle">العربية</button>
+            <a class="lang-toggle" href="./ar/terms" hreflang="ar" lang="ar">العربية</a>
         </div>
         <div class="header">
             <div class="logo"><img src="./icon.png?v=4" alt="Foresight icon"></div>
@@ -178,170 +192,11 @@ body a{color:var(--accent);overflow-wrap:anywhere}
             <p><strong>Email:</strong> <a href="mailto:support@foresightfinancialplanner.com">support@foresightfinancialplanner.com</a></p>
         </div>
 
-        <div id="content-ar" style="display:none;">
-            <p>مرحباً بك في Foresight. هو تطبيق جوال مقره في المملكة العربية السعودية ("نحن" أو "لنا" أو "خاصتنا"). بإنشاء حساب واستخدام تطبيقنا ("التطبيق")، فإنك توافق على الالتزام بشروط الخدمة هذه ("الشروط"). يرجى قراءتها بعناية قبل استخدام التطبيق.</p>
-
-            <div class="warning">
-                <strong>تنويه مهم:</strong>
-                <p style="margin-bottom: 0;">Foresight مجرد أداة تساعدك على استكشاف القرارات المالية، <strong>وليس بديلاً عن المستشارين الماليين المختصين.</strong> التطبيق لا يقدم مشورة استثمارية أو ضريبية أو قانونية أو مالية. استشر دائماً مختصين مؤهلين قبل اتخاذ قرارات مالية كبيرة.</p>
-            </div>
-
-            <h2>1. قبول الشروط</h2>
-            <p>بإنشاء حساب أو استخدام Foresight، فإنك تؤكد أنك:</p>
-            <ul>
-                <li>بلغت 18 عاماً على الأقل</li>
-                <li>قرأت وفهمت هذه الشروط</li>
-                <li>توافق على الالتزام بهذه الشروط وسياسة الخصوصية</li>
-                <li>أنت أهل قانونياً لإبرام اتفاقيات ملزمة</li>
-            </ul>
-
-            <h2>2. وصف الخدمة</h2>
-            <p>يوفر Foresight أدوات لـ:</p>
-            <ul>
-                <li>تتبع وعرض أموالك الشخصية</li>
-                <li>إنشاء سيناريوهات مالية افتراضية</li>
-                <li>متابعة أهداف الادخار وتقدم سداد الديون</li>
-                <li>تلقي رؤى مبنية على البيانات التي تدخلها</li>
-            </ul>
-            <p>يعتمد التطبيق بالكامل على المعلومات التي تدخلها يدوياً. لا نربط بحساباتك البنكية أو أي مؤسسات مالية خارجية.</p>
-
-            <h2>3. حسابات المستخدمين</h2>
-            <p>لاستخدام Foresight، يجب إنشاء حساب. أنت مسؤول عن:</p>
-            <ul>
-                <li>تقديم معلومات حساب دقيقة</li>
-                <li>الحفاظ على أمان بيانات تسجيل الدخول</li>
-                <li>جميع الأنشطة التي تتم عبر حسابك</li>
-                <li>إبلاغنا فوراً بأي استخدام غير مصرح به</li>
-            </ul>
-
-            <h2>4. مسؤوليات المستخدم</h2>
-            <p>عند استخدام التطبيق، توافق على:</p>
-            <ul>
-                <li>استخدام التطبيق لأغراض مشروعة فقط</li>
-                <li>إدخال معلومات مالية دقيقة وصادقة</li>
-                <li>عدم محاولة الوصول إلى حسابات أو بيانات مستخدمين آخرين</li>
-                <li>عدم محاولة عكس هندسة التطبيق أو تفكيكه</li>
-                <li>عدم استخدام التطبيق بطريقة قد تضر الخدمة</li>
-                <li>الامتثال لجميع القوانين واللوائح المعمول بها</li>
-            </ul>
-
-            <h2>5. دقة المعلومات</h2>
-            <p>التوقعات والرؤى المالية التي يقدمها التطبيق مبنية فقط على البيانات التي تدخلها. لا نضمن دقة أو اكتمال أو موثوقية أي حسابات أو توقعات. أنت مسؤول عن:</p>
-            <ul>
-                <li>التحقق من دقة البيانات التي تدخلها</li>
-                <li>فهم أن التوقعات هي تقديرات فقط</li>
-                <li>اتخاذ قراراتك المالية المدروسة بنفسك</li>
-            </ul>
-
-            <h2>6. الرسوم والدفع</h2>
-            <p>Foresight مجاني تماماً للتحميل والاستخدام. جميع المميزات متاحة بدون أي تكلفة، بدون اشتراكات أو مشتريات داخل التطبيق أو رسوم خفية.</p>
-            <p>يتم توزيع التطبيق عبر App Store من Apple. في حال إضافة أي مميزات مدفوعة مستقبلاً، سنقوم بتحديث هذه الشروط وإخطارك بوضوح قبل تطبيق أي رسوم.</p>
-
-            <h2>7. إنهاء الحساب</h2>
-            <p>يمكنك حذف حسابك في أي وقت من إعدادات التطبيق. قد نعلق أو ننهي حسابك إذا:</p>
-            <ul>
-                <li>انتهكت هذه الشروط</li>
-                <li>انخرطت في نشاط احتيالي أو غير قانوني</li>
-                <li>أسأت استخدام التطبيق</li>
-            </ul>
-            <p>عند إنهاء الحساب، سيتم حذف بياناتك وفقاً لسياسة الخصوصية.</p>
-
-            <h2>8. الملكية الفكرية</h2>
-            <p>Foresight وجميع المحتوى والمميزات مملوكة لنا ومحمية بقوانين الملكية الفكرية. لا يجوز لك:</p>
-            <ul>
-                <li>نسخ أو تعديل أو توزيع التطبيق</li>
-                <li>استخدام علامتنا التجارية بدون إذن</li>
-                <li>إنشاء أعمال مشتقة من التطبيق</li>
-            </ul>
-
-            <h2>9. تحديد المسؤولية</h2>
-            <div class="highlight">
-                <p>بالقدر الذي يسمح به القانون:</p>
-                <ul>
-                    <li>التطبيق مقدم "كما هو" بدون ضمانات من أي نوع، صريحة أو ضمنية</li>
-                    <li>لسنا مسؤولين عن أي قرارات مالية تتخذها بناءً على التطبيق</li>
-                    <li>لسنا مسؤولين عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية</li>
-                    <li>إجمالي مسؤوليتنا لا يتجاوز المبلغ الذي دفعته لنا (إن وجد) خلال الـ 12 شهراً الماضية</li>
-                </ul>
-            </div>
-
-            <h2>10. التعويض</h2>
-            <p>توافق على تعويضنا وإبرائنا من أي مطالبات أو أضرار أو نفقات ناتجة عن استخدامك للتطبيق أو انتهاكك لهذه الشروط أو انتهاك حقوق أي طرف ثالث.</p>
-
-            <h2>11. القانون المعمول به وحل النزاعات</h2>
-            <p>تخضع هذه الشروط لقوانين المملكة العربية السعودية وتُفسر وفقاً لها.</p>
-            <p>أي نزاع ناتج عن هذه الشروط أو استخدامك للتطبيق يجب أولاً محاولة حله بالتفاوض بحسن نية. إذا لم يتم التوصل إلى حل خلال 30 يوماً، يجوز لأي طرف اللجوء إلى المحاكم المختصة في المملكة العربية السعودية، أو التحكيم عبر المركز السعودي للتحكيم التجاري (SCCA) في الرياض.</p>
-            <p>بصرف النظر عما سبق، يجوز لأي طرف طلب أمر قضائي مستعجل. يجب تقديم الدعاوى بشكل فردي فقط؛ تتنازل عن حق المشاركة في دعوى جماعية.</p>
-
-            <h2>12. التغييرات على الشروط</h2>
-            <p>قد نعدل هذه الشروط في أي وقت. سنخطرك بالتغييرات الجوهرية عبر التطبيق أو البريد الإلكتروني قبل 14 يوماً على الأقل. استمرارك في استخدام التطبيق بعد دخول التغييرات حيز التنفيذ يعني قبولك للشروط المحدثة. إذا لم توافق، يمكنك حذف حسابك قبل سريان التغييرات.</p>
-
-            <h2>13. شروط المنصات الخارجية</h2>
-            <p>التطبيق متاح عبر App Store من Apple. أنت تقر وتوافق على أن:</p>
-            <ul>
-                <li>هذه الشروط بينك وبين Foresight (وليس Apple). نحن، وليس Apple، مسؤولون عن التطبيق ومحتواه.</li>
-                <li><strong>نطاق الترخيص:</strong> الترخيص الممنوح لك للتطبيق هو ترخيص غير قابل للتحويل لاستخدام التطبيق على أي منتجات من Apple تملكها أو تتحكم بها، وفقاً لقواعد الاستخدام المنصوص عليها في شروط وأحكام Apple Media Services، فيما عدا أن التطبيق يمكن الوصول إليه واستخدامه من قبل الحسابات الأخرى المرتبطة بك عبر المشاركة العائلية أو الشراء بالجملة.</li>
-                <li><strong>الصيانة والدعم:</strong> نحن مسؤولون بشكل كامل عن تقديم أي خدمات صيانة ودعم للتطبيق، وفقاً لما يتطلبه القانون المعمول به. Apple غير ملزمة بتقديم أي خدمات صيانة أو دعم للتطبيق.</li>
-                <li>في حالة عدم توافق التطبيق مع أي ضمان، يمكنك إخطار Apple وستقوم برد سعر الشراء (إن وجد). بالقدر الذي يسمح به القانون، ليس لـ Apple أي التزام ضمان آخر، وأي مطالبات أو خسائر أو مسؤوليات أو أضرار أو تكاليف أو نفقات تُعزى إلى أي فشل في الالتزام بأي ضمان ستكون مسؤوليتنا وحدنا.</li>
-                <li>Apple غير مسؤولة عن أي مطالبات متعلقة بالتطبيق بما في ذلك مطالبات المسؤولية عن المنتج ومطالبات الامتثال القانوني والمطالبات الناشئة بموجب قوانين حماية المستهلك أو الخصوصية.</li>
-                <li>في حالة أي مطالبة بانتهاك الملكية الفكرية، نحن وليس Apple مسؤولون عن التحقيق والدفاع والتسوية.</li>
-                <li><strong>الامتثال القانوني:</strong> تقر وتضمن أنك (1) لست موجوداً في دولة خاضعة لحظر من حكومة الولايات المتحدة، أو مصنفة من قبل الحكومة الأمريكية كدولة "داعمة للإرهاب"؛ و(2) غير مدرج في أي قائمة حكومية أمريكية للأطراف المحظورة أو المقيدة.</li>
-                <li><strong>شروط الأطراف الخارجية:</strong> يجب عليك الامتثال لشروط الأطراف الخارجية المعمول بها عند استخدام التطبيق (على سبيل المثال، اتفاقية خدمة البيانات اللاسلكية الخاصة بك).</li>
-                <li>Apple وشركاتها التابعة مستفيدون خارجيون من هذه الشروط. بقبولك لهذه الشروط، يحق لـ Apple إنفاذها ضدك.</li>
-            </ul>
-
-            <h2>14. قابلية الفصل</h2>
-            <p>إذا تبين عدم قابلية تنفيذ أي بند من هذه الشروط، تظل البنود الأخرى سارية بالكامل.</p>
-
-            <h2>15. الاتفاق الكامل</h2>
-            <p>تشكل هذه الشروط مع سياسة الخصوصية الاتفاق الكامل بينك وبيننا بخصوص استخدامك للتطبيق وتحل محل جميع الاتفاقيات السابقة.</p>
-
-            <h2>16. تواصل معنا</h2>
-            <p>إذا كان لديك أسئلة حول هذه الشروط، تواصل معنا:</p>
-            <p><strong>المطوّر:</strong> ياسر السليس (مؤسسة فردية)</p>
-            <p><strong>عنوان العمل:</strong> الرياض، المملكة العربية السعودية</p>
-            <p><strong>الهاتف:</strong> <a href="tel:+966547330007" dir="ltr">+966547330007</a></p>
-            <p><strong>البريد الإلكتروني:</strong> <a href="mailto:support@foresightfinancialplanner.com">support@foresightfinancialplanner.com</a></p>
-        </div>
-
         <a href="./" class="back-link" id="backLink">&larr; Back to Home</a>
 
         <div class="footer">
             <p id="footerText">&copy; 2026 Foresight. All rights reserved.</p>
         </div>
     </div>
-    <script>
-        // A `?lang=` param (set when the app opens this page) takes priority
-        // over the stored preference, so the site opens in whatever language
-        // the app is currently set to rather than a stale local choice.
-        var urlLang = new URLSearchParams(window.location.search).get('lang');
-        var currentLang = (urlLang === 'en' || urlLang === 'ar') ? urlLang : (localStorage.getItem('foresight_lang') || 'en');
-
-        function applyLanguage(lang) {
-            currentLang = lang;
-            localStorage.setItem('foresight_lang', lang);
-            var html = document.documentElement;
-            html.setAttribute('lang', lang);
-            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-
-            var langBtn = document.getElementById('langToggle');
-            langBtn.textContent = lang === 'en' ? 'العربية' : 'English';
-
-            document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
-            document.getElementById('content-ar').style.display = lang === 'ar' ? 'block' : 'none';
-
-            document.getElementById('pageTitle').textContent = lang === 'en' ? 'Terms of Service' : 'شروط الخدمة';
-            document.getElementById('lastUpdated').textContent = lang === 'en' ? 'Last Updated: April 16, 2026' : 'آخر تحديث: 16 أبريل 2026';
-            document.getElementById('backLink').innerHTML = lang === 'en' ? '&larr; Back to Home' : 'العودة للرئيسية &rarr;';
-            document.getElementById('footerText').innerHTML = lang === 'en' ? '&copy; 2026 Foresight. All rights reserved.' : '&copy; 2026 Foresight. جميع الحقوق محفوظة.';
-            document.title = lang === 'en' ? 'Terms of Service - Foresight' : 'شروط الخدمة - Foresight';
-        }
-
-        function toggleLanguage() {
-            applyLanguage(currentLang === 'en' ? 'ar' : 'en');
-        }
-
-        applyLanguage(currentLang);
-    </script>
 </body>
 </html>

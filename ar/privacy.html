@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - Foresight</title>
+    <link rel="canonical" href="https://foresightfinancialplanner.com/ar/privacy">
+    <link rel="alternate" hreflang="en" href="https://foresightfinancialplanner.com/privacy">
+    <link rel="alternate" hreflang="ar" href="https://foresightfinancialplanner.com/ar/privacy">
+    <link rel="alternate" hreflang="x-default" href="https://foresightfinancialplanner.com/privacy">
+    <script>
+    // The app and older links open pages with ?lang=. Send the other language to its own address, and drop the rest.
+    (function () {
+        var q = new URLSearchParams(location.search), l = q.get('lang');
+        if (l === null) return;
+        q.delete('lang'); q = q.toString();
+        var rest = (q ? '?' + q : '') + location.hash;
+        if (l === 'en') location.replace('../privacy' + rest); else history.replaceState(null, '', location.pathname + rest);
+    })();
+    </script>
+    <link rel="icon" type="image/png" href="../icon.png?v=4">
+    <link rel="apple-touch-icon" href="../icon.png?v=4">
+    <style>
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(../fonts/Manrope-Regular.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(../fonts/Manrope-SemiBold.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(../fonts/Manrope-Bold.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:400;font-display:swap;src:url(../fonts/Almarai-Regular.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:600 700;font-display:swap;src:url(../fonts/Almarai-Bold.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#FAFBFC;--surface:#EAECEF;--card:#FFFFFF;--border:#E4E7EC;--divider:#EDEEF1;--text:#141A24;--text2:#5A6472;--muted:#646E7D;--accent:#2564EB;--wash:#E7EEFB;--fill:#5AA0F2;--label:#0A0E17;--good:#0E7A50;--bad:#C63C39;--calm:#0E7A50;--stable:#2564EB;--stretched:#8F5E0A;--risky:#C63C39;--cash:#3E7CB1;--fund:#0891B2;--goals:#3E8E43;--inv:#7E57C2;--loan:#A8548A;--shadow:0 4px 12px rgba(20,26,36,.06);--nav:rgba(250,251,252,.92);--foot:#0F1420;--footline:#242C3C;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1420;--surface:#1E2432;--card:#171C28;--border:#242C3C;--divider:#2A3346;--text:#F4F6FA;--text2:#99A2B4;--muted:#7E8799;--accent:#7FB8FF;--wash:#1B2740;--fill:#5FA5FA;--label:#0A0E17;--good:#34D399;--bad:#F87171;--calm:#34D399;--stable:#5FA5FA;--stretched:#FBBF24;--risky:#F87171;--cash:#6BA6DE;--fund:#2CC5DE;--goals:#5CCB63;--inv:#A98EDA;--loan:#D07FB4;--shadow:0 4px 12px rgba(0,0,0,.18);--nav:rgba(15,20,32,.92);--foot:#171C28;--footline:#2A3346;color-scheme:dark}}
+body{--k:1;font-family:Manrope,-apple-system,sans-serif;background:var(--bg);min-height:100vh;padding:20px}
+[dir=rtl] body{--k:1.1;font-family:Almarai,Manrope,sans-serif;text-align:right;direction:rtl}
+body .container{background:var(--card);border-radius:20px;padding:clamp(20px,5vw,40px);max-width:800px;margin:0 auto;box-shadow:var(--shadow);border:1px solid var(--border)}
+body .header{text-align:center;margin-bottom:30px}
+body .header-top{display:flex;justify-content:flex-end;margin-bottom:15px}
+body .lang-toggle{display:inline-block;text-decoration:none;line-height:normal;background:var(--card);border:1px solid var(--border);padding:10px 14px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);font-family:Almarai,Manrope,sans-serif}
+body .lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
+body .logo{display:inline-flex;align-items:center;justify-content:center;margin-bottom:15px}
+body .logo img{width:64px;height:64px;border-radius:14px;box-shadow:0 0 0 1px var(--border)}
+body h1{color:var(--text);margin-bottom:5px;font-size:calc(28px*var(--k));font-weight:700;line-height:1.25}
+body .updated{color:var(--muted);font-size:calc(14px*var(--k));margin-bottom:30px}
+body h2{color:var(--text);font-size:calc(20px*var(--k));font-weight:700;margin:28px 0 14px;line-height:1.35}
+body h3{color:var(--text);font-size:calc(16px*var(--k));font-weight:600;margin:20px 0 10px}
+body p{color:var(--text2);font-size:calc(15px*var(--k));line-height:1.75;margin-bottom:15px}
+body ul{color:var(--text2);font-size:calc(15px*var(--k));line-height:1.75;margin-bottom:15px;margin-inline-start:22px}
+body li{margin-bottom:8px}
+body strong{color:var(--text);font-weight:600}
+body .highlight{background:var(--wash);padding:20px;border-radius:14px;margin:20px 0}
+body .warning{background:var(--surface);padding:20px;border-radius:14px;margin:20px 0;border-inline-start:4px solid var(--stretched)}
+body .back-link{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--accent);text-decoration:none;font-weight:600;font-size:calc(15px*var(--k));min-height:44px}
+body .back-link:hover{text-decoration:underline}
+body .footer{margin-top:40px;text-align:center;padding-top:20px;border-top:1px solid var(--border)}
+body .footer p{color:var(--muted);font-size:calc(14px*var(--k))}
+body a{color:var(--accent);overflow-wrap:anywhere}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-top">
+            <a class="lang-toggle" href="../privacy" hreflang="en" lang="en">English</a>
+        </div>
+        <div class="header">
+            <div class="logo"><img src="../icon.png?v=4" alt="Foresight icon"></div>
+            <h1 id="pageTitle">سياسة الخصوصية</h1>
+            <p class="updated" id="lastUpdated">آخر تحديث: 14 نوفمبر 2026</p>
+        </div>
+
+        <div id="content-ar">
+            <p>Foresight هو تطبيق جوال مقره في المملكة العربية السعودية ("نحن" أو "لنا" أو "خاصتنا"). نحن ملتزمون بحماية خصوصيتك. توضح سياسة الخصوصية هذه كيف نجمع ونستخدم ونحمي معلوماتك عند استخدامك لتطبيقنا.</p>
+
+            <div class="highlight">
+                <strong>النقاط الرئيسية:</strong>
+                <ul>
+                    <li>فقط بريدك الإلكتروني والبيانات المالية التي تدخلها يتم مزامنتها مع سحابتنا الآمنة</li>
+                    <li>لا نبيع بياناتك لأي جهة خارجية</li>
+                    <li>لا نربط بحساباتك البنكية أبداً</li>
+                    <li>نجمع بيانات استخدام مجهولة المصدر (مثل الشاشات التي تفتحها) لتحسين التطبيق — ولا نجمع أبداً الأرقام المالية التي تدخلها، ولا نشاركها مع المعلنين</li>
+                    <li>يمكنك حذف حسابك وجميع بياناتك في أي وقت</li>
+                </ul>
+            </div>
+
+            <h2>1. المعلومات التي نجمعها</h2>
+            <h3>المعلومات التي تقدمها:</h3>
+            <p>عند إنشاء حساب واستخدام التطبيق، نجمع:</p>
+            <ul>
+                <li><strong>البريد الإلكتروني:</strong> يُستخدم للمصادقة والإشعارات المهمة</li>
+                <li><strong>البيانات المالية التي تدخلها:</strong> الدخل والأصول والديون ومعلومات الإنفاق التي تدخلها يدوياً</li>
+                <li><strong>تفضيلات التطبيق:</strong> العملة وإعدادات العرض وتفضيلات الإشعارات</li>
+            </ul>
+            <h3>المعلومات المجموعة تلقائياً:</h3>
+            <p>عند استخدامك للتطبيق، قد يجمع مزودو البنية التحتية لدينا تلقائياً بيانات تقنية محدودة، بما في ذلك:</p>
+            <ul>
+                <li>عنوان IP (يُستخدم للمصادقة الآمنة ومنع الاحتيال)</li>
+                <li>نوع الجهاز وإصدار نظام التشغيل</li>
+                <li>إصدار التطبيق وسجلات الأعطال (لتشخيص الأخطاء وإصلاحها)</li>
+                <li>طوابع زمنية عامة للاستخدام (مثل وقت تسجيل الدخول)</li>
+                <li>أحداث استخدام داخل التطبيق — الشاشات والميزات التي تستخدمها ووقت فتحك للتطبيق — يجمعها لنا مزوّد التحليلات PostHog لفهم كيفية استخدام التطبيق وتحسينه (لا تتضمن أبداً القيم المالية التي تدخلها)</li>
+                <li>عنوان الإشعارات: إذا سمحت بالإشعارات وأبقيت خيار «الإشعارات» مفعّلًا في الإعدادات، نحفظ عنوانًا عشوائيًا لهاتفك تصدره Apple و Expo، مع لغة التطبيق. لا يرتبط باسمك أو بريدك الإلكتروني، ويُحفظ حتى لو لم تُنشئ حسابًا. نستخدمه فقط لإرسال تذكيرات المتابعة المالية وأخبار عن التطبيق بين حين وآخر. إيقاف الإشعارات يحذفه.</li>
+            </ul>
+            <p>تُعالَج تحليلات الاستخدام وتقارير الأعطال لدينا بواسطة PostHog نيابةً عنا، وتُخزَّن على خوادم داخل الاتحاد الأوروبي، وتُستخدم حصرياً لتحسين التطبيق. يُعرَّف كل تثبيت للتطبيق برقم عشوائي، وعند تسجيل دخولك يُربط هذا الرقم برقم حساب عشوائي، ولا يُربط أبداً ببريدك الإلكتروني أو اسمك. نوقف تحديد الموقع من عنوان IP وتسجيل الشاشة والتتبع التلقائي للمسات. لا نستخدم أدوات إعلان خارجية، ولا نبني ملفات إعلانية، ولا نتتبعك عبر التطبيقات أو المواقع الأخرى. لا نجمع موقعك أو جهات اتصالك أو أي بيانات تتجاوز ما ذُكر أعلاه.</p>
+
+            <h2>2. كيف نستخدم معلوماتك</h2>
+            <p>نستخدم معلوماتك فقط من أجل:</p>
+            <ul>
+                <li>توفير ميزات التقييم المالي وتخطيط السيناريوهات</li>
+                <li>مزامنة بياناتك عبر أجهزتك عند تسجيل الدخول</li>
+                <li>إرسال تذكيرات المتابعة المالية الشهرية وأخبار عن الميزات الجديدة بين حين وآخر (إن كانت الإشعارات مفعّلة)</li>
+                <li>تشخيص المشاكل التقنية وتحسين استقرار التطبيق</li>
+                <li>تحسين تجربة التطبيق</li>
+            </ul>
+            <p>نعالج بياناتك على أساس قانوني يتمثل في تنفيذ العقد (تقديم الخدمة التي اشتركت فيها) و، عند الاقتضاء، موافقتك الصريحة.</p>
+
+            <h2>3. تخزين البيانات والأمان</h2>
+            <p>يتم تخزين بياناتك بأمان باستخدام Supabase، منصة سحابية موثوقة بتشفير على مستوى الصناعة (AES-256 عند التخزين، TLS أثناء النقل). نطبق إجراءات أمنية مناسبة للحماية من الوصول غير المصرح به.</p>
+            <p><strong>موقع البيانات:</strong> يتم تخزين بياناتك على خوادم في شمال شرق آسيا (سيول، كوريا الجنوبية)، يديرها مزود البنية التحتية السحابية لـ Supabase (AWS ap-northeast-2).</p>
+
+            <h2>4. الخدمات الخارجية</h2>
+            <p>نستخدم الخدمات الخارجية التالية:</p>
+            <ul>
+                <li><strong>Supabase:</strong> للمصادقة والتخزين الآمن للبيانات (<a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a>)</li>
+                <li><strong>Apple (تسجيل الدخول بـ Apple):</strong> للمصادقة. عند تسجيل الدخول بـ Apple ID، تعالج Apple بيانات المصادقة وفقاً لسياسة الخصوصية الخاصة بهم (<a href="https://apple.com/legal/privacy" target="_blank">apple.com/legal/privacy</a>)</li>
+                <li><strong>Expo:</strong> لتوصيل التطبيق والإشعارات (<a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a>)</li>
+                <li><strong>PostHog:</strong> لتحليلات الاستخدام وتقارير الأعطال، وتُخزَّن في الاتحاد الأوروبي (<a href="https://posthog.com/privacy" target="_blank">posthog.com/privacy</a>)</li>
+            </ul>
+            <p>هذه الخدمات لها سياسات خصوصية خاصة بها وتعالج البيانات وفقاً لشروطها. اخترنا مزودين يستوفون معايير الأمان والخصوصية.</p>
+
+            <h2>5. مشاركة البيانات</h2>
+            <p>لا نبيع أو نتاجر أو نؤجر معلوماتك الشخصية لأي جهة خارجية. قد نشارك المعلومات فقط:</p>
+            <ul>
+                <li>بموافقتك الصريحة</li>
+                <li>للامتثال للالتزامات القانونية أو الطلبات المشروعة</li>
+                <li>لحماية حقوقنا وسلامتنا وسلامة مستخدمينا</li>
+                <li>مع مزودي الخدمة (المذكورين في القسم 4) حصرياً لغرض تشغيل التطبيق</li>
+            </ul>
+
+            <h2>6. الاحتفاظ بالبيانات</h2>
+            <p>نحتفظ ببياناتك طالما حسابك نشط وحسب الحاجة لتقديم خدمات التطبيق. إذا كان حسابك غير نشط لمدة 24 شهراً متتالياً، قد نرسل لك إشعاراً، وإذا لم يصل رد خلال 30 يوماً، سنحذف حسابك وجميع البيانات المرتبطة.</p>
+            <p>بعد حذف الحساب (سواء بطلب منك أو بسبب عدم النشاط)، سيتم حذف جميع بياناتك الشخصية والمالية نهائياً من خوادمنا خلال 30 يوماً.</p>
+
+            <h2>7. حقوقك</h2>
+            <p>حسب موقعك، قد يكون لديك الحقوق التالية بخصوص بياناتك الشخصية:</p>
+            <ul>
+                <li><strong>الوصول:</strong> عرض جميع البيانات المرتبطة بحسابك</li>
+                <li><strong>الحذف:</strong> طلب حذف حسابك وجميع البيانات المرتبطة</li>
+                <li><strong>التصحيح:</strong> طلب تصحيح البيانات غير الدقيقة</li>
+                <li><strong>تقييد المعالجة:</strong> طلب تقييد كيفية استخدامنا لبياناتك</li>
+                <li><strong>إلغاء الاشتراك:</strong> تعطيل الإشعارات في أي وقت</li>
+                <li><strong>سحب الموافقة:</strong> حيثما كانت المعالجة مبنية على الموافقة، يمكنك سحبها في أي وقت</li>
+            </ul>
+            <p>لممارسة أي من هذه الحقوق، تواصل معنا عبر البريد الإلكتروني أدناه أو استخدم الميزات المتاحة داخل التطبيق. سنرد على الطلبات الصحيحة خلال 30 يوماً.</p>
+
+            <h2>8. المستخدمون الدوليون وGDPR</h2>
+            <p>إذا كنت في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة أو سويسرا، لديك حقوق إضافية بموجب اللائحة العامة لحماية البيانات (GDPR) أو التشريعات المكافئة، بما في ذلك حق تقديم شكوى لهيئة حماية البيانات المحلية.</p>
+            <p>أساسنا القانوني لمعالجة بياناتك هو: (أ) تنفيذ العقد — المعالجة ضرورية لتقديم الخدمات؛ و(ب) المصلحة المشروعة — معالجة بيانات تقنية محدودة للحفاظ على أمان واستقرار التطبيق.</p>
+            <p>إذا تم نقل بياناتك خارج المنطقة الاقتصادية الأوروبية، نضمن وجود ضمانات مناسبة مثل البنود التعاقدية القياسية المعتمدة من المفوضية الأوروبية.</p>
+
+            <h2>9. سكان كاليفورنيا (CCPA)</h2>
+            <p>إذا كنت مقيماً في كاليفورنيا، لديك حقوق إضافية بموجب قانون خصوصية المستهلك في كاليفورنيا (CCPA):</p>
+            <ul>
+                <li><strong>الحق في المعرفة:</strong> يمكنك طلب تفاصيل حول المعلومات الشخصية التي نجمعها وكيفية استخدامها.</li>
+                <li><strong>الحق في الحذف:</strong> يمكنك طلب حذف معلوماتك الشخصية.</li>
+                <li><strong>الحق في عدم التمييز:</strong> لن نميّز ضدك لممارسة حقوقك بموجب CCPA.</li>
+                <li><strong>عدم بيع المعلومات الشخصية:</strong> لا نبيع معلوماتك الشخصية لأي جهة خارجية كما يعرّفها CCPA.</li>
+            </ul>
+
+            <h2>10. إشعار خرق البيانات</h2>
+            <p>في حالة حدوث خرق أمني يؤثر على بياناتك الشخصية، سنخطر المستخدمين المتأثرين عبر البريد الإلكتروني و/أو إشعار داخل التطبيق دون تأخير غير مبرر وخلال 72 ساعة كحد أقصى. سنخطر أيضاً هيئات حماية البيانات المعنية وفقاً للقانون المعمول به.</p>
+
+            <h2>11. حذف الحساب</h2>
+            <p>يمكنك حذف حسابك في أي وقت من إعدادات التطبيق (الإعدادات &gt; الحساب &gt; حذف حسابي). سيتم حذف جميع بياناتك من خوادمنا نهائياً خلال 30 يوماً. يمكنك أيضاً طلب الحذف بالتواصل معنا عبر البريد الإلكتروني أدناه.</p>
+
+            <h2>12. خصوصية الأطفال</h2>
+            <p>Foresight غير مخصص للمستخدمين دون 18 عاماً. لا نجمع معلومات من الأطفال عن علم. إذا اكتشفنا جمع بيانات شخصية لطفل دون 18 عاماً عن غير قصد، سنحذفها فوراً.</p>
+
+            <h2>13. التغييرات على هذه السياسة</h2>
+            <p>قد نحدّث سياسة الخصوصية من وقت لآخر. سنخطرك بالتغييرات الجوهرية عبر التطبيق أو البريد الإلكتروني قبل 14 يوماً على الأقل من دخولها حيز التنفيذ. ننصحك بمراجعة هذه السياسة دورياً.</p>
+
+            <h2>14. تواصل معنا</h2>
+            <p>إذا كان لديك أسئلة حول سياسة الخصوصية أو ترغب في ممارسة حقوقك أو لديك مخاوف حول كيفية التعامل مع بياناتك، تواصل معنا:</p>
+            <p><strong>البريد الإلكتروني:</strong> <a href="mailto:support@foresightfinancialplanner.com">support@foresightfinancialplanner.com</a></p>
+        </div>
+
+        <a href="./" class="back-link" id="backLink">العودة للرئيسية &rarr;</a>
+
+        <div class="footer">
+            <p id="footerText">&copy; 2026 Foresight. جميع الحقوق محفوظة.</p>
+        </div>
+    </div>
+</body>
+</html>
