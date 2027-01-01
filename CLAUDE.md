@@ -1,6 +1,6 @@
 # Foresight support site: agent instructions
 
-Static website for Foresight Financial Planner: `index.html`, `privacy.html`, `terms.html`, plus images. Served at foresightfinancialplanner.com (`CNAME`). Plain HTML and CSS, no build step. English pages are in the root and Arabic pages have the same names in `ar/`. The app opens the English address with a `?lang=` parameter, and a short script in each page sends `?lang=ar` to the `ar/` address, so keep that working. A new page needs both files, links between them (`hreflang`, `canonical`) and two lines in `sitemap.xml`.
+Static website for Foresight Financial Planner: `index.html`, `privacy.html`, `terms.html`, plus images. Served at foresightfinancialplanner.com (`CNAME`). Plain HTML and CSS, no build step. English pages are in the root and Arabic pages have the same names in `ar/`. The app opens the English address with a `?lang=` parameter, and a short script in each page sends `?lang=ar` to the `ar/` address, so keep that working. A new page needs both files, links between them (`hreflang`, `canonical`) and two lines in `sitemap.xml`. Keep `google29e86df62ac7a36b.html`: Google Search Console uses it to confirm who owns the site.
 
 ## Rules
 
